@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forma za unos podataka</title>
+    <link rel="stylesheet" href="forme11.css" />
+  </head>
+  <body>
+    <div class="form-container">
+      <form action="#" method="POST">
+        <label for="marka">Marka auta:</label>
+        <input type="text" id="ime" name="ime" required />
+
+        <label for="model">Model:</label>
+        <input type="text" id="prezime" name="prezime" required />
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label>Gorivo:</label>
+        <div class="gender-options">
+          <label for="musko">Benzin</label>
+          <input type="radio" id="musko" name="pol" value="Muško" required />
+
+          <label for="zensko">Dizel</label>
+          <input type="radio" id="zensko" name="pol" value="Žensko" required />
+        </div>
+
+        <div class="buttons">
+          <button type="submit">Pošaljite</button>
+          <button type="reset">Poništi</button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
